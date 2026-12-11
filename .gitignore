@@ -1,0 +1,9 @@
+# Copyrighted book and original zips: copy by hand between laptops
+books/
+_archive/
+
+# Local tooling / OS noise
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
+~$*
