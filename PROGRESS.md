@@ -2,9 +2,17 @@
 
 Tick `[x]` when done. Columns: **G** grammar added to master file · **R** reading · **L** listening · **W** writing · **S** speaking · **HW** homework done.
 
-Current lesson: **2 Reisen (Adjektivdeklination)** – homework due Wed 25.11.2026   Started: _(date)_   Exam date: _(date)_
-Last class filed: Fri 20.11.2026 → `grammar/teacher-lessons/2026-11-20_*`
-Class folder (Lektion 0–3) filed on 11.12.2026 → see `CLASS-MATERIAL-INDEX.md`. Material for lessons after L3 has not been added yet.
+Current lesson in class: **5 Im Schrank (obwohl / trotzdem, Relativsätze)** – class of Fri 18.12.2026. Open homework: AB Lk5 ex. 1–5, Relativpronomen exercises (with solutions). Lektion 4 homework (AB Lk4, Verben mit Präposition, evaluation) was due Wed 16.12.
+Self-study: **Lektion 4 first** (matches class), then back to Lektion 0 (past tenses, paused after Session 1).   Started: _(date)_   Exam date: _(date)_
+Last class filed: Fri 18.12.2026 → `CLASS-MATERIAL-INDEX.md` (Lektion 5). Lessons 1–4 material is filed.
+
+## Lektion 5 – Im Schrank · plan: `lesson-prep/2026-12-18_L5_Relativpronomen.md`
+- [ ] Session 1 Relativpronomen (= homework)  [ ] 2 obwohl/trotzdem + Satzverbindungen  [ ] 3 KB 22–24 + wegen + Aussprache
+- [ ] Homework Relativpronomen exercises · [ ] AB Lk5 ex. 1–5
+
+## Lektion 4 – Gemeinsam essen · plan: `lesson-prep/2026-12-16_L4_Essen-und-Trinken.md`
+- [ ] Session 1 Verb + Präposition, wo(r)-/da(r)-  [ ] 2 da(r)- + Nebensatz  [ ] 3 Café-Angebote + Nomen-Nomen  [ ] 4 Einladung schreiben
+- [ ] Homework AB Lk4 (incl. Selbstkontrolle) · [ ] Verben-mit-Präposition sheet · [ ] Course evaluation
 
 ## Lektion 0 – Erzählen (past tenses) · plan: `lesson-prep/2026-12-11_L0_Erzaehlen_Vergangenheit.md`
 - [ ] Session 1 Perfekt  [ ] 2 Präteritum  [ ] 3 Perfekt vs. Präteritum  [ ] 4 Plusquamperfekt  [ ] 5 als/wenn/wann/ob

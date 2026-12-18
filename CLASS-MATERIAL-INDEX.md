@@ -43,6 +43,43 @@ Topics: Perfekt, Präteritum, Plusquamperfekt, *als / wenn / wann / ob*, strong 
 | Exercise sheet *Infinitiv + zu* | E `L3-StadtLand/L3_Infinitiv-zu_Uebung.pdf` |
 | Repetition exercises + solution (*Schritte plus neu 5*) | E `L3-StadtLand/L3_Infinitiv_Wiederholung.pdf`, `…_Loesung.pdf` |
 
+## Lektion 4 – Essen und Trinken (Verben mit Präposition, da(r)-/wo(r)-) · Friday 11.12.2026
+| What | File |
+|---|---|
+| Class notes of 11.12. (scan; typed summary next to it) | G `2026-12-11_Unterrichtsnotizen.pdf` / `.md` |
+| **Homework:** Verben mit Präposition, exercises 13–19 (*Schritte plus neu 3*) and solution | `homework/modul-2/2026-12-11_L4_Verben-mit-Praeposition.pdf`, `…_Loesung.pdf` |
+| Verb + preposition + case list, 6 pages (*Sicher! B1+*, ⌕ partly image) | E `modul-2/L4-EssenTrinken/L4_Verben-Praeposition_Sicher-B1plus.pdf` |
+| Listening transcript Kilian Lechner (KB 20/6) | T `L4_Transkript-Kilian.pdf` |
+| ⚠ Not yet in the repo: Kursbuch pp. 18–21 (use the book PDF, PDF page = book page + 12), Arbeitsbuch Lektion 4, the Grammatikclip (KB 21/8, on ILIAS) | – |
+
+## Lektion 5 – Im Schrank (kausale / konzessive Zusammenhänge: *obwohl, trotzdem*; Relativsätze) · Wed 16.12. and Fri 18.12.2026
+| What | File |
+|---|---|
+| Class notes of 16.12. (scan with worked answers; typed summary next to it) | G `2026-12-16_Unterrichtsnotizen.pdf` / `.md` |
+| ⌕ Relativsatz handout (Relativpronomen table, blanks) | G `L5-Kleidung/L5_Relativsatz.pdf` |
+| ⌕ **Satzverbindungen Übersicht** (all connectors by verb position) | G `L5-Kleidung/L5_Satzverbindungen-Uebersicht.pdf` |
+| **Homework (due Fri 18.12.): Relativpronomen exercises, with solutions** (scan) | `homework/modul-2/2026-12-16_L5_Relativpronomen_Uebungen-Loesungen.pdf` |
+| *obwohl* exercises + solution; *trotzdem* exercises + solution (*Schritte plus neu 4/5*) | E `modul-2/L5-Kleidung/L5_Obwohl.pdf`, `…_Loesung.pdf`, `L5_Trotzdem.pdf`, `…_Loesung.pdf` |
+| Perfekt "Ferienkurs" worksheet (past-tense revision) | E `modul-1/L0-Erzaehlen/2026-12-16_Perfekt-Ferienkurs.pdf` |
+| ⚠ Not yet in the repo: **AB Lk5 ex. 1–5 (homework)**, AB Lk3/Lk4 Aussprache, Kursbuch pp. 22–25 (use the book PDF, PDF page = book page + 12) | – |
+
+**Extras (teacher marked these as optional)**
+| What | File |
+|---|---|
+| ⌕ *eben* – 6 meanings (B1 overview) | G `Extras/Extra_eben-Uebersicht.pdf` |
+| ⌕ Präpositionen A1 – case review | G `Extras/Extra_Praepositionen-A1.pdf` |
+| *wegen* worksheet (with solutions) | E `modul-2/L5-Kleidung/Extra_wegen-Arbeitsblatt_mit-Loesungen.pdf` |
+| "Ich möchte auf einer Insel wohnen" – relative clauses, + solution | E `modul-2/L5-Kleidung/Extra_Relativsaetze-Insel.pdf`, `…_Loesung.pdf` |
+
+## Class calendar (known dates)
+| Date | Lesson | Notes file |
+|---|---|---|
+| Fri 20.11.2026 | L1 wrap-up → L2 Adjektivdeklination | `grammar/teacher-lessons/2026-11-20_Unterrichtsnotizen.md` |
+| Fri 11.12.2026 | L4 Verben mit Präposition | `grammar/teacher-lessons/2026-12-11_Unterrichtsnotizen.md` |
+| Wed 16.12.2026 | L4 → L5, Relativsatz, Perfekt revision | `grammar/teacher-lessons/2026-12-16_Unterrichtsnotizen.md` |
+| Fri 18.12.2026 | L5 obwohl / trotzdem, Satzverbindungen | handouts only (see Lektion 5 above) |
+(The zip of 11.12. shows the class has moved on to Lektion 4. The materials for Lektion 3 and for 27.11.–4.12. may exist in other zips.)
+
 ## Notes
 - The class folder is numbered Lektion 0–3. Lektion 1–3 = Vielfalt B1+ lessons 1–3. Lektion 0 is the teacher's own revision unit on narrating in the past, which is not in the Vielfalt contents.
 - Three files in the zip were identical to those already filed on 24.11. and were not duplicated.
